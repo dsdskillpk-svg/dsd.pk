@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+innovation-showcase-cloudflare.zip
+public/profile.jpg
+public/resume.pdf
+public/projects/
+src/components/Resume.tsx
+src/data/resumeData.ts
