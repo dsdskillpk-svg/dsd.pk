@@ -31,4 +31,18 @@ export const innovations: Innovation[] = [
       instructions: "เปิดระบบในแท็บใหม่ แล้วดูรายละเอียดและทำตามขั้นตอนที่ระบุบนหน้าเว็บ",
     },
   },
+  {
+    slug: "queue-booking", title: "ระบบจองคิวออนไลน์", category: "Service Innovation", status: "พร้อมใช้งาน",
+    description: "จองคิวรับบริการของสถาบันพัฒนาฝีมือแรงงาน 36 ประจวบคีรีขันธ์ผ่านระบบออนไลน์",
+    problem: "ผู้รับบริการต้องการช่องทางจองคิวล่วงหน้า",
+    audience: "ประชาชนที่ต้องการติดต่อขอรับบริการจากสถาบัน",
+    outcome: "ผู้รับบริการเข้าถึงระบบจองคิวได้จากคลังนวัตกรรม",
+    technologies: ["Google Apps Script"], keywords: ["จองคิว", "นัดหมาย", "รับบริการ"],
+    demo: {
+      kind: "external",
+      actionLabel: "จองคิวออนไลน์",
+      url: "https://script.google.com/macros/s/AKfycbxDYS16fr0JviQiJlfpj6bjFY8qB15mTl8kkEqHw4JlRqRDXRb7AFtZf29VMmXx199y/exec",
+      instructions: "เปิดระบบจองคิวในแท็บใหม่ แล้วทำตามขั้นตอนบนหน้าเว็บ",
+    },
+  },
 ];
